@@ -1,3 +1,8 @@
+https://github.com/aibolem/A_SPEc/wiki/Aluminum,-Thulium,-Molybdenum,-Oxygen
+
+![image](https://github.com/aibolem/A_SPEc/assets/102619282/fd0689be-769b-486a-b1c7-dd180539a26c)
+
+
 СтатbЯRTi©💦 Открытый АЙ До©т₽уჼ
 ©10_19® мартÅ℗Q 2024 g.гㅋ.
 
