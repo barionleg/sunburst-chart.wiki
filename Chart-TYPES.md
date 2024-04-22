@@ -1,5 +1,41 @@
 Chart TYPES
 
+https://www.highcharts.com/demo/highcharts/parliament-chart
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/d317adf0-dd83-4ddf-92b4-ae0a4fb2478c)
+
+https://www.highcharts.com/demo/highcharts/sunburst
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/14f15ed8-cfcc-44e8-b7ba-68f5e3b355ce)
+
+https://www.highcharts.com/demo/highcharts/treegraph-boxes
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/fb7ff37c-7116-40db-97fb-69bf759e2a62)
+
+https://www.highcharts.com/demo/maps/topojson-projection
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/a78412c8-8e03-4428-8db0-ffb174bd911b)
+
+
+https://www.highcharts.com/demo/maps/distribution
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/504d3ff7-43ff-44fb-83d9-c6f87a33ed96)
+
+
+https://www.highcharts.com/demo/maps/cinema-seat-plan
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/1d254227-67c0-4c4b-9254-a734ce9a76e3)
+
+https://www.highcharts.com/demo/maps/geoheatmap-orthographic
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/5a26c04e-ef01-4681-8884-6c677de9379a)
+
+https://www.highcharts.com/demo/maps/flowmap-world-cup
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/76ecaa82-4f2b-4f30-b08a-fc4710080ab3)
+
+
+
 https://www.highcharts.com/demo#highcharts-demo-more-chart-types
 
 ![image](https://github.com/barionleg/sunburst-chart/assets/102619282/454b12b3-6b78-4b24-b511-653836c0b7b8)
