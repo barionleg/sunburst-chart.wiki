@@ -1,5 +1,24 @@
 Chart TYPES
 
+https://www.highcharts.com/demo/
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/fef46891-b681-4b90-b8e5-501a948bf489)
+
+
+https://www.highcharts.com/demo/highcharts/sonified-function
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/bd5c1574-a2e8-48cc-9283-b51375e841f4)
+
+
+https://www.highcharts.com/demo/highcharts/polar-advanced
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/fbe7631b-725b-4a42-ac1e-c7f9c5bea335)
+
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/63a9d1ed-c1d7-478d-b805-af4f47faa1a8)
+
+https://www.highcharts.com/demo/highcharts/polar-wind-rose
+
 https://www.highcharts.com/demo/highcharts/parliament-chart
 
 ![image](https://github.com/barionleg/sunburst-chart/assets/102619282/d317adf0-dd83-4ddf-92b4-ae0a4fb2478c)
