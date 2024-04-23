@@ -14,6 +14,9 @@ https://www.highcharts.com/demo/highcharts/polar-advanced
 
 ![image](https://github.com/barionleg/sunburst-chart/assets/102619282/fbe7631b-725b-4a42-ac1e-c7f9c5bea335)
 
+how-to-make-a-wind-rose-with-python-tutorial
+
+https://hatarilabs.com/ih-en/how-to-make-a-wind-rose-with-python-tutorial
 
 ![image](https://github.com/barionleg/sunburst-chart/assets/102619282/63a9d1ed-c1d7-478d-b805-af4f47faa1a8)
 
