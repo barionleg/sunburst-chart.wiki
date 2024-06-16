@@ -1,3 +1,12 @@
+https://codigo-postal.co/en-us/usa/zip/46635/
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/cddf0c57-ea50-4daa-863a-b6330ae22c31)
+
+https://www.gpskoordinaten.de/ 👏 Å₽пЛЕ ©hemiЭ€ ბრანდი Rogor©
+
+![image](https://github.com/barionleg/sunburst-chart/assets/102619282/6d37fc1a-cace-42ea-a741-aa51e0fdd8da)
+
+
 [Welcome to the ng2-charts wiki!
 ](https://github.com/barionleg/ng2-charts/wiki/)
 
