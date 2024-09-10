@@ -1,4 +1,5 @@
-Chart TYPES
+[Chart TYPES
+](https://github.com/barionleg/sunburst-chart/wiki/Chart-TYPES/)
 
 https://www.highcharts.com/demo/
 
