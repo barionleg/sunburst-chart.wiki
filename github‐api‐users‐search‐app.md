@@ -5,7 +5,7 @@
 
 ## disskussion
 
-# 10 🐖💨🔟  💿v.🐮ßi°ჼજ⁀➴
+# 10 🐖💨🔟  💿v.🐮ßi°ჼજ⁀➴ ☣ 🐱
 
 https://barionleg.github.io/github-api-users-search-app/
 
