@@ -1,6 +1,6 @@
 https://github.com/barionleg/sunburst-chart/wiki/
 
-# Challänge to create chart чармония  чoœæ©т
+# [Challänge to create chart чармония  чoœæ©т](https://github.com/barionleg/sunburst-chart/wiki/чoœæ©т-challänge)
 
 Перейти к справке о страницах разрешения неоднозначности
 Константа 
@@ -85,4 +85,4 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/index.html
 ![image](https://github.com/aibolem/A_SPEc/assets/102619282/36b3a7dc-f35e-4259-abe3-c03713cbafb3)
 
 
-JÅ ბ.ი. uЛиЖЕ©К ₾ი
+[JÅ ბ.ი. uЛиЖЕ©К ₾ი](https://github.com/barionleg/sunburst-chart/wiki/чoœæ©т-challänge)
