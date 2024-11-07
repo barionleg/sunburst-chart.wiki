@@ -29,3 +29,12 @@ Mapping Affinities: Democratizing Data Visualizations, di D.Rodighiero e G.Viscu
 https://www.observa.it/mapping-affinities-democratizing-data-visualizations-di-d-rodighiero-e-g-viscusi/
 
 ![image](https://github.com/user-attachments/assets/7790614b-e01e-42a3-bd77-f1538971ab84)
+
+
+19:41
+
+20241107 PARIS 
+
+Meine liebes 'frau mutter' gegangen till der andra världer!
+
+Auf Vider Sein!
