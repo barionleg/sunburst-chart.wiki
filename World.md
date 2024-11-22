@@ -9,6 +9,8 @@ last version:
 
 linked to: https://barionleg.github.io/sunburst-chart/example/world/indexo.html
 
+https://github.com/barionleg/sunburst-chart/wiki/World
+
 ![image](https://github.com/user-attachments/assets/f948d807-cb55-4316-aab9-7d2626441cad)
 
 
