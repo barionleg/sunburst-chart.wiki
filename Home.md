@@ -5,6 +5,11 @@ https://barionleg.github.io/sunburst-chart/example/large-data/index.html
 
 ![image](https://github.com/barionleg/sunburst-chart/assets/102619282/bd217d50-486c-4d03-8b10-597365d3f3ed)
 
+sun flux flare data: https://services.swpc.noaa.gov/json/ to dwintegrate
+
+![image](https://github.com/user-attachments/assets/07f97eb5-f8d9-417f-8407-eb4b20147940)
+
+
 testa: view-source:https://fiddle.jshell.net/BlackLabel/tekh7mo3/show/?editor_console=
 
 Chart TYPES
