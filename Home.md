@@ -15,8 +15,13 @@ way: http://nuclphys.sinp.msu.ru/cosmw/cosmw3.htm#4
 https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/cosmw/cosmw3.htm
 
 
-
 ![image](https://github.com/user-attachments/assets/6985f733-8d47-445b-9e7c-ae435a91edcb)
+
+file:///L:/WEBB_OFFLINE/msux/nuclphys/nuclphys.sinp.msu.ru/students/nphm/04_tt.htm
+
+Схема: кипящего водо-водного реактора BRW
+
+![image](https://github.com/user-attachments/assets/7d34293f-1380-43cd-b284-0cbabc315be4)
 
 
 testa: view-source:https://fiddle.jshell.net/BlackLabel/tekh7mo3/show/?editor_console=
