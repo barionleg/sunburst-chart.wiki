@@ -17,7 +17,7 @@ https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/cosmw/cosmw3.htm
 
 ![image](https://github.com/user-attachments/assets/6985f733-8d47-445b-9e7c-ae435a91edcb)
 
-file:///L:/WEBB_OFFLINE/msux/nuclphys/nuclphys.sinp.msu.ru/students/nphm/04_tt.htm
+file:///L:/WEBB_OFFLINE/msux/nuclphys/******/nphm/04_tt.htm
 
 Схема: кипящего водо-водного реактора BRW
 
