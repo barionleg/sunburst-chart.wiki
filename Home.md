@@ -12,6 +12,10 @@ sun flux flare data: https://services.swpc.noaa.gov/json/ to dwintegrate
 
 way: http://nuclphys.sinp.msu.ru/cosmw/cosmw3.htm#4    
 
+https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/cosmw/cosmw3.htm
+
+
+
 ![image](https://github.com/user-attachments/assets/6985f733-8d47-445b-9e7c-ae435a91edcb)
 
 
