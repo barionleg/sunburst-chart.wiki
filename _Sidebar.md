@@ -1,3 +1,7 @@
+
+<img width="243" height="130" alt="image" src="https://github.com/user-attachments/assets/94983849-9316-4eab-935d-49aa0a17e701" />
+
+
 კონცეპტი 잡아 줘 ჩავა ჯო და რაც მარცხნივ სწერია ამ გვერძე https://github.com/barionleg/sunburst-chart/wiki/동위원소-изото₽пbI
 
 ცუდად არ გამიგოდ, მაგრამ ჩვენი დიდი წინაპრის გრანდ პარანტის იკორეა ანსამბლერ ენის ბექგრაუნდის არმოვაჩინე.
